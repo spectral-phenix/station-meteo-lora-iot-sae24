@@ -12,7 +12,7 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-4169E1?logo=postgresql&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-26%2F26-2ea44f)
 
-**Contexte :** projet de 1ʳᵉ année de BUT Réseaux & Télécommunications (IUT Nord Franche-Comté, juin 2026), réalisé en trinôme en deux jours dans le cadre de la SAÉ 2.04 *« Projet intégratif — Internet des objets »*. Une SAÉ est un projet en situation professionnelle, découpé en jalons. Équipe : Antonin C., Emirkan Ö., Elvin T. (groupe 3).
+**Contexte :** projet de 1ʳᵉ année de BUT Réseaux & Télécommunications (IUT Nord Franche-Comté, juin 2026), réalisé en trinôme en deux jours dans le cadre de la SAÉ 2.04 *« Projet intégratif — Internet des objets »*. Une SAÉ est un projet en situation professionnelle, découpé en jalons.
 
 **Scénario :** notre société fictive, *Air T.*, est mandatée par Météo-France après la manipulation d'un capteur de température à Roissy-Charles-de-Gaulle par des parieurs. Mission : reproduire une chaîne de mesure similaire à celle du client, en trouver les faiblesses et proposer des solutions.
 
