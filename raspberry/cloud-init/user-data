@@ -1,0 +1,28 @@
+#cloud-config
+# Copié dans la partition boot de la carte microSD : configure le Pi au premier démarrage,
+# sans écran ni clavier (headless). Hostname et utilisateur imposés : rtX, X = n° de groupe.
+
+hostname: rt3
+
+locale: fr_FR.UTF-8
+timezone: Europe/Paris
+
+ssh_pwauth: true
+
+users:
+  - name: rt3
+    groups: users,adm,dialout,audio,netdev,video,plugdev,cdrom,games,input,gpio,spi,i2c,render,sudo
+    shell: /bin/bash
+    sudo: ALL=(ALL) NOPASSWD:ALL
+    lock_passwd: false
+    # empreinte SHA-512 du mot de passe, générée avec : mkpasswd -m sha-512
+    passwd: <empreinte retirée avant publication>
+
+rpi:
+    spi: true
+    i2c: true
+    serial: true
+    onewire: true
+    enable_usb_gadget: true
+
+enable_ssh: true
